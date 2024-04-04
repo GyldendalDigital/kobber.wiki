@@ -5,4 +5,6 @@
 
 ### Modules
 
+- [color](../wiki/color)
+- [contrast](../wiki/contrast)
 - [stringifyStyleObject](../wiki/stringifyStyleObject)
