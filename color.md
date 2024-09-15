@@ -20,7 +20,7 @@ Not supporting hsl or color names like "red"
 
 #### Defined in
 
-[packages/kobber-components/src/utils/color.ts:8](https://github.com/GyldendalDigital/kobber/blob/0f408c71d96cdfade1f087f0ba2476f1b63405a0/packages/kobber-components/src/utils/color.ts#L8)
+[packages/kobber-components/src/utils/color.ts:8](https://github.com/GyldendalDigital/kobber/blob/c345dfe7921add1518c695254ecd12161277fd78/packages/kobber-components/src/utils/color.ts#L8)
 
 ___
 
@@ -43,4 +43,4 @@ Borrowed from
 
 #### Defined in
 
-[packages/kobber-components/src/utils/color.ts:22](https://github.com/GyldendalDigital/kobber/blob/0f408c71d96cdfade1f087f0ba2476f1b63405a0/packages/kobber-components/src/utils/color.ts#L22)
+[packages/kobber-components/src/utils/color.ts:22](https://github.com/GyldendalDigital/kobber/blob/c345dfe7921add1518c695254ecd12161277fd78/packages/kobber-components/src/utils/color.ts#L22)
