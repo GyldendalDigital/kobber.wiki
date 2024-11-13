@@ -49,4 +49,4 @@ if(isElementType<MyWebComponent>(myElement, MyWebComponent)) {
 
 #### Defined in
 
-[packages/kobber-components/src/utils/isElementType.ts:25](https://github.com/GyldendalDigital/kobber/blob/41615929b59f65bed4930ecb3ae710c1d15eeb01/packages/kobber-components/src/utils/isElementType.ts#L25)
+[packages/kobber-components/src/utils/isElementType.ts:25](https://github.com/GyldendalDigital/kobber/blob/734f620e9e78b14992bdcdd5581ac763fe42eb18/packages/kobber-components/src/utils/isElementType.ts#L25)
