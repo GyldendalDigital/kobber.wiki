@@ -89,4 +89,4 @@ export class MyGrid extends LitElement {
 
 #### Defined in
 
-[packages/kobber-components/src/utils/stringifyStyleObject.ts:78](https://github.com/GyldendalDigital/kobber/blob/edbb74639efa755008f5dd7559bbeb970e45f7dc/packages/kobber-components/src/utils/stringifyStyleObject.ts#L78)
+[packages/kobber-components/src/utils/stringifyStyleObject.ts:78](https://github.com/GyldendalDigital/kobber/blob/1c23ae8b0e512706fcd14f6450e249ec57bc537c/packages/kobber-components/src/utils/stringifyStyleObject.ts#L78)
