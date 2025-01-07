@@ -22,7 +22,7 @@ WCAG
 
 #### Defined in
 
-[packages/kobber-components/src/utils/contrast.ts:75](https://github.com/GyldendalDigital/kobber/blob/127bb0b9dcc87016a1db4b0e82832cf9691e6c4d/packages/kobber-components/src/utils/contrast.ts#L75)
+[packages/kobber-components/src/utils/contrast.ts:75](https://github.com/GyldendalDigital/kobber/blob/20aa25b72fc0a5d3836902310ed91e2c4c7d41a6/packages/kobber-components/src/utils/contrast.ts#L75)
 
 ___
 
@@ -49,4 +49,30 @@ Returns same colors if WCAG complicant, or adjusted colors if not
 
 #### Defined in
 
-[packages/kobber-components/src/utils/contrast.ts:16](https://github.com/GyldendalDigital/kobber/blob/127bb0b9dcc87016a1db4b0e82832cf9691e6c4d/packages/kobber-components/src/utils/contrast.ts#L16)
+[packages/kobber-components/src/utils/contrast.ts:16](https://github.com/GyldendalDigital/kobber/blob/20aa25b72fc0a5d3836902310ed91e2c4c7d41a6/packages/kobber-components/src/utils/contrast.ts#L16)
+
+___
+
+### isContrastCompliant
+
+▸ **isContrastCompliant**(`color1`, `color2`, `isLargeFont`, `complianceLevel?`): `boolean`
+
+WCAG
+[minimum contrast](https://www.w3.org/TR/2008/REC-WCAG20-20081211/#visual-audio-contrast-contrast)
+
+#### Parameters
+
+| Name | Type | Default value |
+| :------ | :------ | :------ |
+| `color1` | `string` | `undefined` |
+| `color2` | `string` | `undefined` |
+| `isLargeFont` | `boolean` | `undefined` |
+| `complianceLevel` | ``"AA"`` \| ``"AAA"`` | `"AA"` |
+
+#### Returns
+
+`boolean`
+
+#### Defined in
+
+[packages/kobber-components/src/utils/contrast.ts:58](https://github.com/GyldendalDigital/kobber/blob/20aa25b72fc0a5d3836902310ed91e2c4c7d41a6/packages/kobber-components/src/utils/contrast.ts#L58)

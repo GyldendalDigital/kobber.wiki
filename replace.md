@@ -25,4 +25,4 @@ https://stackoverflow.com/a/71353081
 
 #### Defined in
 
-[packages/kobber-components/src/utils/replace.ts:5](https://github.com/GyldendalDigital/kobber/blob/127bb0b9dcc87016a1db4b0e82832cf9691e6c4d/packages/kobber-components/src/utils/replace.ts#L5)
+[packages/kobber-components/src/utils/replace.ts:5](https://github.com/GyldendalDigital/kobber/blob/20aa25b72fc0a5d3836902310ed91e2c4c7d41a6/packages/kobber-components/src/utils/replace.ts#L5)
