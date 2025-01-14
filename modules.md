@@ -1,5 +1,3 @@
-# @gyldendal/kobber-components
-
 ## Modules
 
 - [color](../wiki/color)

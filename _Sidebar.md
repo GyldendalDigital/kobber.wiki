@@ -1,9 +1,4 @@
-## @gyldendal/kobber-components
-
-- [Home](../wiki/Home)
-- [Exports](../wiki/Exports)
-
-### Modules
+## API
 
 - [color](../wiki/color)
 - [contrast](../wiki/contrast)
