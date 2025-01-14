@@ -22,7 +22,7 @@ WCAG
 
 #### Defined in
 
-[packages/kobber-components/src/utils/contrast.ts:75](https://github.com/GyldendalDigital/kobber/blob/378b34e6914df6eb39c7f8c0847b645d1447bffb/packages/kobber-components/src/utils/contrast.ts#L75)
+[packages/kobber-components/src/utils/contrast.ts:75](https://github.com/GyldendalDigital/kobber/blob/a9b05cce2457557369940a49e55fefa4bfedc3c5/packages/kobber-components/src/utils/contrast.ts#L75)
 
 ___
 
@@ -49,7 +49,7 @@ Returns same colors if WCAG complicant, or adjusted colors if not
 
 #### Defined in
 
-[packages/kobber-components/src/utils/contrast.ts:16](https://github.com/GyldendalDigital/kobber/blob/378b34e6914df6eb39c7f8c0847b645d1447bffb/packages/kobber-components/src/utils/contrast.ts#L16)
+[packages/kobber-components/src/utils/contrast.ts:16](https://github.com/GyldendalDigital/kobber/blob/a9b05cce2457557369940a49e55fefa4bfedc3c5/packages/kobber-components/src/utils/contrast.ts#L16)
 
 ___
 
@@ -75,4 +75,4 @@ WCAG
 
 #### Defined in
 
-[packages/kobber-components/src/utils/contrast.ts:58](https://github.com/GyldendalDigital/kobber/blob/378b34e6914df6eb39c7f8c0847b645d1447bffb/packages/kobber-components/src/utils/contrast.ts#L58)
+[packages/kobber-components/src/utils/contrast.ts:58](https://github.com/GyldendalDigital/kobber/blob/a9b05cce2457557369940a49e55fefa4bfedc3c5/packages/kobber-components/src/utils/contrast.ts#L58)
