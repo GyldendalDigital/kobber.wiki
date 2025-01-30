@@ -2,7 +2,7 @@
 
 > **getContrastCompliantColors**(`__namedParameters`): `object`
 
-Defined in: [packages/kobber-components/src/utils/contrast.ts:16](https://github.com/GyldendalDigital/kobber/blob/f54bcebca442b4537fd5143cbbc246916fd9bde1/packages/kobber-components/src/utils/contrast.ts#L16)
+Defined in: [packages/kobber-components/src/utils/contrast.ts:16](https://github.com/GyldendalDigital/kobber/blob/7cc9c6c20721a9daae21da361c27e7e518b1c993/packages/kobber-components/src/utils/contrast.ts#L16)
 
 Returns same colors if WCAG complicant, or adjusted colors if not
 
