@@ -2,7 +2,7 @@
 
 > **parseToRgb**(`color`): `RgbColor` \| `RgbaColor`
 
-Defined in: [packages/kobber-components/src/utils/color.ts:22](https://github.com/GyldendalDigital/kobber/blob/35477a8727eda048d945abb6ccaa19660fafd238/packages/kobber-components/src/utils/color.ts#L22)
+Defined in: [packages/kobber-components/src/utils/color.ts:22](https://github.com/GyldendalDigital/kobber/blob/ab272865c0e62096d359cbf980323d38e26bebc9/packages/kobber-components/src/utils/color.ts#L22)
 
 Borrowed from
 [polished](https://github.com/styled-components/polished/blob/main/src/color/parseToRgb.js)
