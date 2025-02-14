@@ -3,6 +3,8 @@
 Components can be used as react components or as web components.<br />
 TypeScript definitions are included.
 
+See also https://kobber.gyldendal.no/komponenter.
+
 ## Installation
 
 Run one of the following commands to add @gyldendal/kobber-components to your project:
@@ -50,7 +52,9 @@ const App = () => <ProgressBar />;
 As a custom element:
 
 ```html
-<script>import "@gyldendal/kobber-components/web-components";</script>
+<script>
+  import "@gyldendal/kobber-components/web-components";
+</script>
 <kobber-progress-bar />
 ```
 
