@@ -2,7 +2,7 @@
 
 > **isElementType**\<`T`\>(`value`, `ElementClass`): `value is T`
 
-Defined in: [packages/kobber-components/src/utils/isElementType.ts:25](https://github.com/GyldendalDigital/kobber/blob/8d8cc6d719e58162a512951c0298a5c1cda859d0/packages/kobber-components/src/utils/isElementType.ts#L25)
+Defined in: [packages/kobber-components/src/utils/isElementType.ts:25](https://github.com/GyldendalDigital/kobber/blob/deafa3a30eae1a21f4c1a133371656b5e2a64ce9/packages/kobber-components/src/utils/isElementType.ts#L25)
 
 Type guard for narrowing an element's type.
 
