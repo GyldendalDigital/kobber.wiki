@@ -2,7 +2,7 @@
 
 > **isContrastCompliant**(`color1`, `color2`, `isLargeFont`, `complianceLevel`): `boolean`
 
-Defined in: [packages/kobber-components/src/utils/contrast.ts:58](https://github.com/GyldendalDigital/kobber/blob/7f80a4327508585038a477811b8b85e077edb296/packages/kobber-components/src/utils/contrast.ts#L58)
+Defined in: [packages/kobber-components/src/utils/contrast.ts:58](https://github.com/GyldendalDigital/kobber/blob/a2a8120250dff00d6f89017eb1c26414faa15206/packages/kobber-components/src/utils/contrast.ts#L58)
 
 WCAG
 [minimum contrast](https://www.w3.org/TR/2008/REC-WCAG20-20081211/#visual-audio-contrast-contrast)
