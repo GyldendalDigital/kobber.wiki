@@ -2,7 +2,7 @@
 
 > **Replace**\<`T`, `S`, `D`, `A`\>: `T` *extends* `` `${infer L}${S}${infer R}` `` ? [`Replace`](../wiki/replace.TypeAlias.Replace)\<`R`, `S`, `D`, `` `${A}${L}${D}` ``\> : `` `${A}${T}` ``
 
-Defined in: [packages/kobber-components/src/utils/replace.ts:6](https://github.com/GyldendalDigital/kobber/blob/c3e88a620d26e84b89b2a499563f4b8d7a35efcc/packages/kobber-components/src/utils/replace.ts#L6)
+Defined in: [packages/kobber-components/src/utils/replace.ts:6](https://github.com/GyldendalDigital/kobber/blob/4869627ccd57470499d32b92fc930b271849076b/packages/kobber-components/src/utils/replace.ts#L6)
 
 ## Type Parameters
 
