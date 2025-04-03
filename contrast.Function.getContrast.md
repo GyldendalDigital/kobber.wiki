@@ -2,7 +2,7 @@
 
 > **getContrast**(`color1`, `color2`): `number`
 
-Defined in: [packages/kobber-components/src/utils/contrast.ts:75](https://github.com/GyldendalDigital/kobber/blob/4d674a001bdec1c6c9c6bdca62c8a05f185383a5/packages/kobber-components/src/utils/contrast.ts#L75)
+Defined in: [packages/kobber-components/src/utils/contrast.ts:75](https://github.com/GyldendalDigital/kobber/blob/5e3df5d93fd23d056b4619bbcb17360fbfda5dfe/packages/kobber-components/src/utils/contrast.ts#L75)
 
 WCAG
 [contrast ratio](https://www.w3.org/TR/2008/REC-WCAG20-20081211/#contrast-ratiodef)
