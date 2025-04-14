@@ -2,7 +2,7 @@
 
 > **isValidColor**(`color`): `boolean`
 
-Defined in: [packages/kobber-components/src/utils/color.ts:8](https://github.com/GyldendalDigital/kobber/blob/22c60db127617748ffef1febc3d214f8e6db0704/packages/kobber-components/src/utils/color.ts#L8)
+Defined in: [packages/kobber-components/src/utils/color.ts:8](https://github.com/GyldendalDigital/kobber/blob/9e2a69ed11015618e510469bca3138eb42834fb7/packages/kobber-components/src/utils/color.ts#L8)
 
 Not supporting hsl or color names like "red"
 
