@@ -1,7 +1,4 @@
 ## Modules
 
-- [color](../wiki/color)
-- [contrast](../wiki/contrast)
-- [isElementType](../wiki/isElementType)
-- [replace](../wiki/replace)
+- [animation-registry](../wiki/animation-registry)
 - [stringifyStyleObject](../wiki/stringifyStyleObject)
