@@ -2,7 +2,7 @@
 
 > **stringifyStyleObject**(`selector`, `styles`): `string`
 
-Defined in: [packages/kobber-components/src/base/utilities/stringifyStyleObject.ts:78](https://github.com/GyldendalDigital/kobber/blob/340f0b58cf3af70a75bff848a8a761f34aed6457/packages/kobber-components/src/base/utilities/stringifyStyleObject.ts#L78)
+Defined in: [packages/kobber-components/src/base/utilities/stringifyStyleObject.ts:78](https://github.com/GyldendalDigital/kobber/blob/9192a7b1c74034ab626199f8d988e7431ef43f25/packages/kobber-components/src/base/utilities/stringifyStyleObject.ts#L78)
 
 Converts an object with CSS properties and values to a CSS string using <a href="https://stylis.js.org/">stylis</a>.<br />
 Useful for adding responsive properties to web components.
