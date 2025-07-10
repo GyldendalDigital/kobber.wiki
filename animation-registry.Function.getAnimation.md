@@ -2,7 +2,7 @@
 
 > **getAnimation**(`el`, `animationName`, `options`): `ElementAnimation`
 
-Defined in: [packages/kobber-components/src/base/utilities/animation-registry.ts:65](https://github.com/GyldendalDigital/kobber/blob/c7cf90fbb276460e9f4233fe4f12936e6d4ccc10/packages/kobber-components/src/base/utilities/animation-registry.ts#L65)
+Defined in: [packages/kobber-components/src/base/utilities/animation-registry.ts:65](https://github.com/GyldendalDigital/kobber/blob/cef03727826a54e5f82ead4c2c6540c6cc9a8bbf/packages/kobber-components/src/base/utilities/animation-registry.ts#L65)
 
 Gets an element's animation. Falls back to the default if no animation is found.
 
