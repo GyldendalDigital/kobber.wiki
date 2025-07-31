@@ -2,7 +2,7 @@
 
 > **setDefaultAnimation**(`animationName`, `animation`): `void`
 
-Defined in: [packages/kobber-components/src/base/utilities/animation-registry.ts:45](https://github.com/GyldendalDigital/kobber/blob/5f086546815e6cb0e45709e0c9d265ec25f56691/packages/kobber-components/src/base/utilities/animation-registry.ts#L45)
+Defined in: [packages/kobber-components/src/base/utilities/animation-registry.ts:45](https://github.com/GyldendalDigital/kobber/blob/b011a189aa8bda53f0504356e7ee73075d66b3d0/packages/kobber-components/src/base/utilities/animation-registry.ts#L45)
 
 Sets a default animation. Components should use the `name.animation` for primary animations and `name.part.animation`
 for secondary animations, e.g. `dialog.show` and `dialog.overlay.show`. For modifiers, use `drawer.showTop`.
