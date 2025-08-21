@@ -109,7 +109,7 @@ cd ../..
 yarn storybook
 ```
 
-If you're building a React-component used in the [docs app](../../apps/docs), you need to build the component every time you make a change:
+If you're building a React-component used in the [docs app](../wiki/_media/docs), you need to build the component every time you make a change:
 
 ```sh
 yarn dev
