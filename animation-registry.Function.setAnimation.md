@@ -2,7 +2,7 @@
 
 > **setAnimation**(`el`, `animationName`, `animation`): `void`
 
-Defined in: [packages/kobber-components/src/base/utilities/animation-registry.ts:53](https://github.com/GyldendalDigital/kobber/blob/d7814c84556ccd1753af562c847d03381213296d/packages/kobber-components/src/base/utilities/animation-registry.ts#L53)
+Defined in: [packages/kobber-components/src/base/utilities/animation-registry.ts:53](https://github.com/GyldendalDigital/kobber/blob/5d18ef62d78b62bddc889da0f6fde48045c975fc/packages/kobber-components/src/base/utilities/animation-registry.ts#L53)
 
 Sets a custom animation for the specified element.
 
